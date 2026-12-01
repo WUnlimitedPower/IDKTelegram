@@ -1,0 +1,128 @@
+"""A small asynchronous-style Telegram Bot API wrapper.
+
+همون API ماژول IDKRubika رو حفظ می‌کنه؛ فقط پشت صحنه با Telegram Bot API
+حرف می‌زنه. پس هر باتی که با ``from idk_rubika import ...`` نوشته شده، فقط با
+تغییر نام ایمپورت به ``from idk_telegram import ...`` روی تلگرام اجرا میشه.
+"""
+
+from .application import Application
+from .bot import RubikaBot
+from .context import Context
+from .database import Database
+from .enums import (
+    ButtonCalendarTypeEnum,
+    ButtonLocationTypeEnum,
+    ButtonSelectionGetEnum,
+    ButtonSelectionSearchEnum,
+    ButtonSelectionTypeEnum,
+    ButtonTextboxTypeKeypadEnum,
+    ButtonTextboxTypeLineEnum,
+    ButtonTypeEnum,
+    ChatKeypadTypeEnum,
+    EnumChatAccess,
+    EventJoinTypeEnum,
+    EventTypeEnum,
+    MetadataTypeEnum,
+    UpdateTypeEnum,
+    FileTypeEnum,
+    ChatTypeEnum,
+)
+from .filters import AndFilter, BaseFilter, InvertFilter, OrFilter, filters
+from .handlers import (
+    CommandHandler,
+    EventHandler,
+    Handler,
+    MessageHandler,
+    UpdateHandler,
+    CommandTextHandler,
+)
+from .models import (
+    AuxData,
+    Bot,
+    Button,
+    ButtonCalendar,
+    ButtonLocation,
+    ButtonNumberPicker,
+    ButtonSelection,
+    ButtonSelectionItem,
+    ButtonStringPicker,
+    ButtonTextbox,
+    ContactMessage,
+    Event,
+    File,
+    ForwardedFrom,
+    Keypad,
+    KeypadRow,
+    Location,
+    Message,
+    Metadata,
+    MetadataPart,
+    Poll,
+    PollStatus,
+    Sticker,
+    Update,
+)
+from .conversation import ConversationHandler
+
+# نام گویاتر برای همان کلاس؛ ساختار API دست‌نخورده می‌مونه.
+TelegramBot = RubikaBot
+
+__all__ = [
+    "Application",
+    "RubikaBot",
+    "TelegramBot",
+    "Context",
+    "Database",
+    "BaseFilter",
+    "AndFilter",
+    "OrFilter",
+    "InvertFilter",
+    "filters",
+    "Handler",
+    "MessageHandler",
+    "CommandHandler",
+    "EventHandler",
+    "UpdateHandler",
+    "UpdateTypeEnum",
+    "EventTypeEnum",
+    "EventJoinTypeEnum",
+    "EnumChatAccess",
+    "ButtonTypeEnum",
+    "ButtonSelectionTypeEnum",
+    "ButtonSelectionSearchEnum",
+    "ButtonSelectionGetEnum",
+    "ButtonCalendarTypeEnum",
+    "ButtonTextboxTypeKeypadEnum",
+    "ButtonTextboxTypeLineEnum",
+    "ButtonLocationTypeEnum",
+    "ChatKeypadTypeEnum",
+    "MetadataTypeEnum",
+    "FileTypeEnum",
+    "ChatTypeEnum",
+    "File",
+    "Location",
+    "AuxData",
+    "ForwardedFrom",
+    "ContactMessage",
+    "PollStatus",
+    "Poll",
+    "Sticker",
+    "Bot",
+    "Message",
+    "Event",
+    "Update",
+    "ButtonSelectionItem",
+    "ButtonSelection",
+    "ButtonCalendar",
+    "ButtonNumberPicker",
+    "ButtonStringPicker",
+    "ButtonTextbox",
+    "ButtonLocation",
+    "Button",
+    "KeypadRow",
+    "Keypad",
+    "MetadataPart",
+    "Metadata",
+    "ConversationHandler",
+    "CommandTextHandler"
+]
